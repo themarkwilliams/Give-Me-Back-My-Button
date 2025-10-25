@@ -7,9 +7,9 @@
 // @match        https://youtube.com/*
 // @grant        none
 // @run-at       document-start
-// @downloadURL  https://raw.githubusercontent.com/themarkwilliams/givemebackmybutton/master/userscript.js
+// @downloadURL  https://raw.githubusercontent.com/themarkwilliams/Give-Me-Back-My-Button/master/userscript.js
 // ==/UserScript==
-// Git: https://github.com/themarkwilliams/givemebackmybutton/blob/master/userscript.js
+// Git: https://github.com/themarkwilliams/Give-Me-Back-My-Button/blob/master/userscript.js
 
 (function() {
     'use strict';
