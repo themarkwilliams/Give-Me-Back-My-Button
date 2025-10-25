@@ -1,6 +1,6 @@
 // ==UserScript==
-// @name         YouTube Next Button Style Remover
-// @version      1.0
+// @name         Give Me Back My YouTube Next Button
+// @version      1.1
 // @description  Removes display:none from .ytp-next-button element
 // @author       mark williams
 // @match        https://www.youtube.com/*
@@ -10,6 +10,8 @@
 // @downloadURL  https://raw.githubusercontent.com/themarkwilliams/Give-Me-Back-My-Button/master/userscript.js
 // ==/UserScript==
 // Git: https://github.com/themarkwilliams/Give-Me-Back-My-Button/blob/master/userscript.js
+// Venmo: https://venmo.com/markwilliams
+// Cash App: https://cash.app/$markwilliams
 
 (function() {
     'use strict';
